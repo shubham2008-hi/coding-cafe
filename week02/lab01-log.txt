@@ -1,0 +1,108 @@
+    1  python3 --version
+    2  cd
+    3  echo $SHELL
+    4  pwd
+    5  ls
+    6  ls -a
+    7  ls  -l
+    8  ls
+    9  ls -a
+   10  /mnt/c/Users/SHUBHAM/Desktop$ ls
+   11  pwd
+   12  ls
+   13  mkdir coding-cafe
+   14  ls
+   15  mkdir /home/shubham/coding-cafe/week-01
+   16  ls
+   17  ls coding-cafe/
+   18  mkdir coding-cafe/week-02
+   19  ls coding-cafe/
+   20  cd coing-cafe
+   21  cd coding cafe
+   22  cd coding-cafe
+   23  ls
+   24  touch README.md
+   25  ls
+   26  ls -l
+   27  pwd
+   28  ls
+   29  ls -a
+   30  ls -l
+   31  cd -
+   32  pwd
+   33  ls
+   34  ls -a
+   35  ls -l
+   36  ls -la coding-cafe
+   37  ls -R coding-cafe
+   38  mv coding-cafe/week-01 coding-cafe/week01
+   39  mv coding-cafe/week-02 coding-cafe/week02
+   40  ls -R coding-cafe
+   41  ls coding-cafe/week02
+   42  touch coding-cafe/week02/notes.md
+   43  ls -l coding-cafe/week02
+   44  ls -R coding-cafe
+   45  nano coding-cafe/week02/notes.md
+   46  cat coding-cafe/week02/notes.md
+   47  cd coding-cafe
+   48  pwd
+   49  cp README.md README-backup.md
+   50  ls
+   51  mv README-backup.md week01/
+   52  cd week01
+   53  ls
+   54  mv README-backup.md old-readme.md
+   55  ls
+   56  rm old-readme.md
+   57  ls
+   58  cd ..
+   59  nano week02/notes.md
+   60  cat week02/notes.md
+   61  cd -/coding-cafe
+   62  echo $PATH
+   63  which python3
+   64  which pip
+   65  which ls
+   66  echo $PATH | tr ':' '\n'
+   67  echo $PATH | tr ':' '\n' | wc -l
+   68  nano week02/notes.md
+   69  cat week02/notes.md
+   70  nano week02/notes.md
+   71  cat week02/notes.md
+   72  cd -/coding-cafe
+   73  ls
+   74  cd ~/coding-cafe
+   75  ls
+   76  cat week02/notes.md
+   77  pyton3
+   78  nano week02/notes.md
+   79  python3 -m venv .venv
+   80  sudo apt install python3.14-venv
+   81  sudo apt update
+   82  sudo apt install python3-venv
+   83  cd week02
+   84  python3 -m venv .venv
+   85  ls -la
+   86  source .venv/bin/activate
+   87  nano notes.md
+   88  tail -n 4 notes.md
+   89  cat notes.md
+   90  nano notes.md
+   91  which python3
+   92  nano notes.md
+   93  pip list
+   94  pip install requests
+   95  pip list
+   96  nano notes.md
+   97  python3 -m pip --version
+   98  nano notes.md
+   99  tail -n 5 notes.md
+  100  deactivate
+  101  man ls
+  102  nano notes.md
+  103  python3
+  104  nano notes.md
+  105  cd -/coding-cafe
+  106  cd~/coding-cafe
+  107  cd ~/coding-cafe
+  108  history > week02/lab01-log.txt
